@@ -11,3 +11,4 @@ IMPORTANT:
 - The repository can remain private; Cloudflare must be connected to it with access granted by you.
 - Add photos under public/photos named photo-1.jpg through photo-4.jpg.
 - Before sharing, test the login from a private/incognito browser window.
+Initial Cloudfare deployment 
