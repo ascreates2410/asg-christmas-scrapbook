@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#24352d">
+<title>A little place for us ♡</title>
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;padding:24px;background:#24352d;color:#f7edda;font-family:Georgia,serif}
+.card{width:min(100%,430px);padding:38px 28px;text-align:center;border:1px solid #c9ad7b;outline:1px solid #c9ad7b;outline-offset:7px;background:#314238;box-shadow:0 20px 70px #1118}
+.stamp{font-size:13px;letter-spacing:4px;color:#d9c49b}.heart{font-size:34px;margin:20px}.title{font-size:36px;font-weight:normal;margin:8px 0}.sub{font-style:italic;color:#e2d5bc;line-height:1.6}
+input{width:100%;padding:15px;margin:22px 0 12px;border:1px solid #c9ad7b;background:#f8f0df;color:#29372e;font:16px Georgia}
+button{width:100%;padding:15px;border:0;background:#c9ad7b;color:#24352d;font: bold 13px Georgia;letter-spacing:2px;cursor:pointer}
+#error{min-height:22px;color:#f0c5ae;font-size:14px}.foot{font-size:12px;color:#d8c7a8;margin-top:25px;letter-spacing:1px}
+</style></head>
+<body><main class="card"><div class="stamp">A PRIVATE LITTLE CORNER</div><div class="heart">✧ ♡ ✧</div><h1 class="title">i love you, by ASG</h1><p class="sub">A tiny scrapbook of December days,<br>little memories, and us.</p>
+<form method="post" action="/login"><input name="password" type="password" placeholder="Our shared password" autocomplete="current-password" required><button type="submit">UNLOCK OUR SCRAPBOOK</button></form>
+<div id="error"></div><div class="foot">CHRISTMAS • NEW YEAR • ALWAYS</div></main>
+<script>if(location.search.includes("error"))document.getElementById("error").textContent="Please try that password again ♡";</script>
+</body></html>

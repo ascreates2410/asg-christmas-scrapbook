@@ -1,0 +1,10 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "i-love-you-by-asg",
+  "main": "index.js",
+  "compatibility_date": "2026-12-25",
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS"
+  }
+}
